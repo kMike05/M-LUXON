@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M-Luxon Solutions - Professional Tech Solutions</title>
+    <meta name="description" content="M-Luxon Solutions provides cutting-edge websites, applications, and system maintenance services to help your business thrive in the digital world.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">M</div>
+                    <span class="logo-text">M-Luxon Solutions</span>
+                </div>
+                
+                <div class="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                
+                <button class="cta-button" onclick="scrollToSection('contact')">Get Quote</button>
+                
+                <button class="mobile-menu-button" id="mobile-menu-button">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+            
+            <div class="mobile-menu" id="mobile-menu">
+                <a href="#home" class="mobile-nav-link">Home</a>
+                <a href="#services" class="mobile-nav-link">Services</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <button class="cta-button mobile-cta" onclick="scrollToSection('contact')">Get Quote</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Professional Tech Solutions for Your Business</h1>
+                    <p class="hero-description">
+                        M-Luxon Solutions delivers cutting-edge websites, applications, and system maintenance services to help your business thrive in the digital world.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="scrollToSection('services')">Explore Services</button>
+                        <button class="btn-secondary" onclick="scrollToSection('contact')">Get Started</button>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Modern tech workspace">
+                    <div class="floating-icon floating-icon-1"><i data-lucide="code"></i></div>
+                    <div class="floating-icon floating-icon-2"><i data-lucide="smartphone"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-description">
+                    We offer comprehensive tech solutions tailored to meet your business needs and drive digital transformation.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="globe"></i>
+                    </div>
+                    <h3 class="service-title">Website Creation</h3>
+                    <p class="service-description">
+                        Custom, responsive websites built with modern technologies. From corporate sites to e-commerce platforms, we create digital experiences that convert.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle"></i>Responsive Design</li>
+                        <li><i data-lucide="check-circle"></i>SEO Optimization</li>
+                        <li><i data-lucide="check-circle"></i>Fast Loading</li>
+                    </ul>
+                    <button class="service-link" onclick="scrollToSection('contact')">
+                        Learn More <i data-lucide="arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+                    <h3 class="service-title">Application Development</h3>
+                    <p class="service-description">
+                        Native and cross-platform mobile apps that engage users. We build scalable applications for iOS, Android, and web platforms.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle"></i>Cross-Platform Development</li>
+                        <li><i data-lucide="check-circle"></i>User-Centric Design</li>
+                        <li><i data-lucide="check-circle"></i>App Store Deployment</li>
+                    </ul>
+                    <button class="service-link" onclick="scrollToSection('contact')">
+                        Learn More <i data-lucide="arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="settings"></i>
+                    </div>
+                    <h3 class="service-title">System Maintenance</h3>
+                    <p class="service-description">
+                        Comprehensive system maintenance and support services. Keep your technology infrastructure running smoothly with our expert care.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle"></i>24/7 Monitoring</li>
+                        <li><i data-lucide="check-circle"></i>Security Updates</li>
+                        <li><i data-lucide="check-circle"></i>Performance Optimization</li>
+                    </ul>
+                    <button class="service-link" onclick="scrollToSection('contact')">
+                        Learn More <i data-lucide="arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About M-Luxon Solutions</h2>
+                    <p class="section-description">
+                        Founded with a vision to bridge the gap between technology and business success, M-Luxon Solutions has been at the forefront of digital innovation.
+                    </p>
+                    
+                    <div class="values">
+                        <div class="value">
+                            <div class="value-icon">
+                                <i data-lucide="target"></i>
+                            </div>
+                            <div class="value-content">
+                                <h3 class="value-title">Our Mission</h3>
+                                <p class="value-description">
+                                    To empower businesses with cutting-edge technology solutions that drive growth, efficiency, and digital transformation.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="value">
+                            <div class="value-icon">
+                                <i data-lucide="eye"></i>
+                            </div>
+                            <div class="value-content">
+                                <h3 class="value-title">Our Vision</h3>
+                                <p class="value-description">
+                                    To be the trusted technology partner that businesses rely on for innovative solutions and exceptional service delivery.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="value">
+                            <div class="value-icon">
+                                <i data-lucide="heart"></i>
+                            </div>
+                            <div class="value-content">
+                                <h3 class="value-title">Our Values</h3>
+                                <p class="value-description">
+                                    Excellence, innovation, integrity, and customer success are at the core of everything we do.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-cards">
+                    <div class="founder-card">
+                        <div class="founder-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" alt="Mike K., Founder" class="founder-image">
+                            <div class="founder-details">
+                                <h3 class="founder-name">Mike K.</h3>
+                                <p class="founder-title">Founder & CEO</p>
+                            </div>
+                        </div>
+                        <p class="founder-quote">
+                            "With over 5 years of experience in the tech industry, I founded M-Luxon Solutions to help businesses leverage technology for growth. Our team is committed to delivering solutions that exceed expectations and drive real results."
+                        </p>
+                    </div>
+                    
+                    <div class="stats-cards">
+                        <div class="stat-card">
+                            <div class="stat-card-number">100%</div>
+                            <div class="stat-card-label">Client Satisfaction</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card-number">15+</div>
+                            <div class="stat-card-label">Tech Stack</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">
+                    Ready to transform your business with technology? Let's discuss your project and create something amazing together.
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-form-section">
+                    <h3 class="form-title">Send us a message</h3>
+                    <p class="form-subtitle">Fill out the form below and we'll get back to you within 24 hours.</p>
+                    
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="website">Website Creation</option>
+                                <option value="app">Application Development</option>
+                                <option value="maintenance">System Maintenance</option>
+                                <option value="consultation">Consultation</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project requirements..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary form-submit">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h3 class="contact-info-title">Contact Information</h3>
+                    <p class="contact-info-subtitle">We're here to help! Reach out through any of these channels.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-method-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-method-details">
+                                <h4 class="contact-method-title">Email</h4>
+                                <p>info@mluxonsolutions.com</p>
+                                <p>support@mluxonsolutions.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-method-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-method-details">
+                                <h4 class="contact-method-title">Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                                <p>Mon-Fri 9AM-6PM EST</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-method-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-method-details">
+                                <h4 class="contact-method-title">Office</h4>
+                                <p>123 Tech Street</p>
+                                <p>Innovation District</p>
+                                <p>New York, NY 10001</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-method-icon">
+                                <i data-lucide="clock"></i>
+                            </div>
+                            <div class="contact-method-details">
+                                <h4 class="contact-method-title">Business Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                <p>Saturday: 10:00 AM - 4:00 PM</p>
+                                <p>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h4 class="social-title">Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+                            <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+                            <a href="#" class="social-link"><i data-lucide="facebook"></i></a>
+                            <a href="#" class="social-link"><i data-lucide="instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">M</div>
+                        <span class="footer-logo-text">M-Luxon Solutions</span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering businesses with innovative technology solutions for a digital future.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services" class="footer-link">Website Creation</a></li>
+                        <li><a href="#services" class="footer-link">App Development</a></li>
+                        <li><a href="#services" class="footer-link">System Maintenance</a></li>
+                        <li><a href="#contact" class="footer-link">Consultation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about" class="footer-link">About Us</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#" class="footer-link">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Get In Touch</h3>
+                    <div class="footer-contact">
+                        <p>info@mluxonsolutions.com</p>
+                        <p>+254759091615</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">© 2025 M-Luxon Solutions. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#" class="legal-link">Privacy Policy</a>
+                        <a href="#" class="legal-link">Terms of Service</a>
+                        <a href="#" class="legal-link">Cookie Policy</a>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
